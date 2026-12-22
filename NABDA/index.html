@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d12"><meta name="description" content="كل يوم تجربة صغيرة تكسر الروتين.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./style.css">
+<title>نبضة — يومك مش نسخة</title>
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">ن</span><span>NABDA<span class="dot">.</span></span></a><button class="icon-btn" id="soundBtn" aria-label="نبضة هادية">✦</button></header>
+<main>
+<section class="hero"><div class="eyebrow"><i class="live-dot"></i> تجربة صغيرة كل يوم</div><h1>يومك مش<br><em>نسخة.</em></h1><p class="hero-copy">اكسر الروتين بحاجة بسيطة. مش مطلوب تغيّر حياتك، جرّب بس حاجة مختلفة النهارده.</p><div class="date-line" id="dateLine"></div></section>
+<section class="daily-card"><div class="card-top"><span class="tag">مهمة النهارده</span><span class="counter" id="dayCount">DROP 001</span></div><div class="orb-wrap"><div class="orb"><span id="challengeEmoji">✦</span></div></div><div class="challenge-type" id="challengeType"></div><h2 id="challengeTitle"></h2><p class="challenge-text" id="challengeText"></p><div class="challenge-meta"><span>الوقت: <b id="challengeTime"></b></span><span>المستوى: <b id="challengeLevel"></b></span></div><button class="primary-btn" id="completeBtn">عملتها! <span>←</span></button><button class="share-btn" id="shareBtn">شارك المهمة مع حد ↗</button></section>
+<section class="progress-section"><div class="section-head"><div><span class="mini-label">استمرارية بسيطة</span><h3>رحلتك لحد دلوقتي</h3></div><div class="streak"><strong id="streakCount">0</strong><small>يوم ورا بعض 🔥</small></div></div><div class="week" id="week"></div><p class="progress-note" id="progressNote"></p></section>
+<section class="extra-grid"><div class="quote-card"><span class="mini-label">فكرة على الماشي</span><p id="thought"></p><button class="text-btn" id="newThought">فكرة تانية ←</button></div><div class="stats-card"><span class="mini-label">تجارب مكتملة</span><strong id="doneCount">0</strong><span>كل واحدة حكاية</span><div class="tiny-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></section>
+<footer><span>نبضة © 2026</span><span>خليك حاضر في يومك.</span></footer>
+</main><div class="toast" id="toast"></div><script src="./app.js"></script>
+</body></html>
